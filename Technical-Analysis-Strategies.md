@@ -12,3 +12,6 @@ fast moving average crosses slower, either going up or down.
 
 #### RSI2
 When 2-period RSI moves below 10, which is considered deeply oversold, buy. Conversely, traders can look for short-selling opportunities when 2-period RSI moves above 90
+
+### Basline buy and hold
+As the name suggests, buy and hold for extended period of time (in our case, the back-testing period).
