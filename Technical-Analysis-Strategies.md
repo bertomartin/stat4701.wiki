@@ -7,6 +7,11 @@ We will test these strategies over different stocks (e.g AAPL) and indices (e.g 
 ### Filter
 x-percent filter: if the percentage changes of price from time t-l to t is greater than x percent, buy and hold the security until it drops at least x percent.
 
+
+| Condition           | Decision      |
+| -------------       |:-------------:|
+| 1-(pt/pt-1) > x/100 | buy/hold      |
+| 1-(pt/pt-1) < x/100 | sell/stay out |
 ### Moving Average Crossover
 fast moving average crosses slower, either going up or down.
 
