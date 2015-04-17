@@ -14,6 +14,7 @@ x-percent filter: if the percentage changes of price from time t-l to t is great
 | 1-(pt/pt-1) < x/100 | sell/stay out |
 ### Moving Average Crossover
 fast moving average crosses slower, either going up or down.
+
 | Condition           | Decision      |
 | -------------       |:-------------:|
 |MAt-fast > MAt-slow  | buy/hold      |
