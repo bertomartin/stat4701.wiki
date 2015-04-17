@@ -1,5 +1,6 @@
 # Overview
 What is a technical analysis strategy?
+Some technical strategies: [stockcharts](http://stockcharts.com/school/doku.php?id=chart_school:trading_strategies)
 
 ## stategies
 
