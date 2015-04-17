@@ -5,7 +5,7 @@ Some technical strategies: [stockcharts](http://stockcharts.com/school/doku.php?
 ## stategies
 We will test these strategies over different stocks (e.g AAPL) and indices (e.g S&P) and compare performance.
 ### Filter
-x-percent filter: if the percentage changes of price from time t-l to t is greater than x percent, buy and hold the security until it drops at least x percent.
+x-percent filter: if the percentage changes of price from time t-l to t is greater than x percent, buy and hold the security until it drops at least x percent. We will use a 1-day period
 
 
 | Condition           | Decision      |
