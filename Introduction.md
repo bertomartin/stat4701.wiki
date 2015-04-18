@@ -1,3 +1,5 @@
+
+***
 We will build a back testing framework for investigating trading strategies. In particular, we will implement a strategy based on news sentiment analysis.
 
 ## Process
@@ -25,6 +27,6 @@ Technical indicators can be broken up into four categories:
 We use the **quantmod** package to explore the time-series stock market data. This package depends on another package called **TTR** (Technical Trading Rules). The TTR package is used for calculating the values of the different technical indicators. We can then compare these values to come up with our trading indicators. Our trading rules are then executed against the indicators. The quantmod package wraps TTR to make it easier to add the technical indicators to the chart series plots. However, as explained below, we will not be using the chartSeries plot extensively, since our aim is to explore and analyze the data.
 
 ### notes
-When using the **quantmod** package, the data you get back is wrapped in an **xts** object. xts is good for time series analysis because it provides a number of utilities for querying the data, such as limiting, filtering, selecting and joining by time period. With the quantmod package you can use the chartSeries command, passing in an xts object, and this will plot a graph that looks like something you'd see on Bloomberg...It has price and volume data over time. This is great for getting an overview of price action, however, what we want to do is to investigate this data, and as we've seen in class, ggplot2 is an excellent package for doing so.
-
+When using the **quantmod** package, the data you get back is wrapped in an **xts** object. xts is good for time series analysis because it provides a number of utilities for querying the data, such as _limiting_, _filtering_, _selecting_ and _joining_ by time period. With the quantmod package you can use the **chartSeries** command, passing in an xts object, and this will plot a graph that looks like something you'd see on Bloomberg...It has price and volume data over time. This is great for getting an overview of price action, however, what we want to do is to investigate this data, and as we've seen in class, ggplot2 is an excellent package for doing so.
+***
 To use ggplot, we extract the time and the data that we want (such as volume, high, low, closing) and construct a dataframe. To get the time component of the object, we use the *index* function: index(Vo(GSPC)). In this example, first the volume is extracted (which leads to a new xts object), then the index function is used to get the time component. To get the actual volume that we'll use as part of the dataframe, we use: drop(coredata(Vo(GSPC))). Next, we simply create a *data frame* and use the extracted components as aesthetics to ggplot.
