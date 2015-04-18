@@ -1,1 +1,1 @@
-Spring 2015, Stat4701, Columbia University
+Stat4701, Spring 2015, Columbia University
