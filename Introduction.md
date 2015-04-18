@@ -20,6 +20,8 @@ _head output of a sample quanmod ticker_
 
 The adjusted Column is the columns adjusted for dividends and splits.
 
+issue: how do we adjust for splits? the adjusted column includes dividends. We want to use closing prices adjusted for splits, or we just use a period where there were no splits.
+
 ## Technical Indicators
 Technical indicators can be broken up into four categories:
 * Trend
