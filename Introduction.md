@@ -16,7 +16,7 @@ When do we compute the signal and when do we trade?
 * use the closing prices to compute the signals, but with a lag of 1 day.
 
 How do we calculate returns?
-* open to close: buy at open, sell at close
+* open to close: buy at open, sell at close: dailyReturn(Cl(gspc))
 * close to close: buy at close, sell at close : Delt(Cl(gspc)), gspc is an xts object 
 
 ## Data
