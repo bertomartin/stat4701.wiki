@@ -27,6 +27,7 @@ another way for log returns: ROC(Cl(gspc))
 
 To get monthly returns from daily data, you can do: as.xts(to.monthly(gspc)), then run the returns functions above.
 
+Similarly, you can calculate the periodic returns for any period (Quarterly, Yearly…) by applying appropriate modifications to the methods above.
 
 ## Data
 _head output of a sample quanmod ticker_
