@@ -1,5 +1,16 @@
 We will build a back testing framework for investigating trading strategies. In particular, we will implement a strategy based on news sentiment analysis.
 
+## Process
+1. Get the Data
+  - We do this using **quantmod** as described below
+2. Create your indicators
+  - This is done using **quantmod** which uses the **TTR** package to get this done.
+3. Construct trading signals from trading rules.
+  - addition of the new signal column
+4. Calculate the returns based on signal.
+
+5. Evaluate the strategy, calculate performance summary
+
 ## Technical Indicators
 Technical indicators can be broken up into four categories:
 * Trend
