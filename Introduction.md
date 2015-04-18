@@ -16,8 +16,14 @@ When do we compute the signal and when do we trade?
 * use the closing prices to compute the signals, but with a lag of 1 day.
 
 How do we calculate returns?
-* open to close: buy at open, sell at close: dailyReturn(Cl(gspc))
-* close to close: buy at close, sell at close : Delt(Cl(gspc)), gspc is an xts object 
+* open to close: buy at open, sell at close: dailyReturn(Cl(gspc)) <--arithmetic return
+* close to close: buy at close, sell at close : Delt(Cl(gspc)), gspc is an xts object <--- arithmetic
+
+Since we will need to calculate **Cumulative Returns**, we have to figure out how to do this.
+Log returns:  diff(log(Cl(gspc)))
+If you have log returns, you can simply add the values for t, t+1 and t+2 together and then take the exponent to get the 3 day cumulative return.
+
+
 
 ## Data
 _head output of a sample quanmod ticker_
