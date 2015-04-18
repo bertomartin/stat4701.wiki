@@ -15,6 +15,10 @@ We will build a back testing framework for investigating trading strategies. In 
 When do we compute the signal and when do we trade?
 * use the closing prices to compute the signals, but with a lag of 1 day.
 
+How do we calculate returns?
+* open to close: buy at open, sell at close
+* close to close: buy at close, sell at close
+
 ## Data
 _head output of a sample quanmod ticker_
 
