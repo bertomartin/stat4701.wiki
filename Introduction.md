@@ -23,6 +23,7 @@ Since we will need to calculate **Cumulative Returns**, we have to figure out ho
 Log returns:  diff(log(Cl(gspc)))
 If you have log returns, you can simply add the values for t, t+1 and t+2 together and then take the exponent to get the 3 day cumulative return.
 
+another way for log returns: ROC(Cl(gspc))
 
 
 ## Data
