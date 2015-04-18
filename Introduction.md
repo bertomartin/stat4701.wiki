@@ -15,6 +15,10 @@ We will build a back testing framework for investigating trading strategies. In 
 When do we compute the signal and when do we trade?
 * use the closing prices to compute the signals, but with a lag of 1 day.
 
+## Data
+_head output of a sample quanmod ticker_
+The adjusted Column is the columns adjusted for dividends and splits.
+
 ## Technical Indicators
 Technical indicators can be broken up into four categories:
 * Trend
