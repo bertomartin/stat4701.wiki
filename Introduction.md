@@ -17,7 +17,7 @@ When do we compute the signal and when do we trade?
 
 How do we calculate returns?
 * open to close: buy at open, sell at close
-* close to close: buy at close, sell at close
+* close to close: buy at close, sell at close : Delt(Cl(gspc)), gspc is an xts object 
 
 ## Data
 _head output of a sample quanmod ticker_
