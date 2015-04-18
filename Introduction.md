@@ -12,6 +12,9 @@ We will build a back testing framework for investigating trading strategies. In 
 
 5. Evaluate the strategy, calculate performance summary
 
+When do we compute the signal and when do we trade?
+* use the closing prices to compute the signals, but with a lag of 1 day.
+
 ## Technical Indicators
 Technical indicators can be broken up into four categories:
 * Trend
