@@ -3,6 +3,7 @@ We will build a back testing framework for investigating trading strategies. In 
 ## Process
 1. Get the Data
   - We do this using **quantmod** as described below
+  - split the data into in sample/out of sample
 2. Create your indicators
   - This is done using **quantmod** which uses the **TTR** package to get this done.
 3. Construct trading signals from trading rules.
