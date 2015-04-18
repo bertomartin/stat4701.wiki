@@ -17,6 +17,7 @@ When do we compute the signal and when do we trade?
 
 ## Data
 _head output of a sample quanmod ticker_
+
 The adjusted Column is the columns adjusted for dividends and splits.
 
 ## Technical Indicators
