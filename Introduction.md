@@ -25,6 +25,8 @@ If you have log returns, you can simply add the values for t, t+1 and t+2 togeth
 
 another way for log returns: ROC(Cl(gspc))
 
+To get monthly returns from daily data, you can do: as.xts(to.monthly(gspc)), then run the returns functions above.
+
 
 ## Data
 _head output of a sample quanmod ticker_
