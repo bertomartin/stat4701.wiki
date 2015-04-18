@@ -12,10 +12,10 @@ We will build a back testing framework for investigating trading strategies. In 
 
 5. Evaluate the strategy, calculate performance summary
 
-When do we compute the signal and when do we trade?
+**When do we compute the signal and when do we trade?**
 * use the closing prices to compute the signals, but with a lag of 1 day.
 
-How do we calculate returns?
+**How do we calculate returns?**
 * open to close: buy at open, sell at close: dailyReturn(Cl(gspc)) <--arithmetic return
 * close to close: buy at close, sell at close : Delt(Cl(gspc)), gspc is an xts object <--- arithmetic
 
@@ -28,6 +28,8 @@ another way for log returns: ROC(Cl(gspc))
 To get monthly returns from daily data, you can do: as.xts(to.monthly(gspc)), then run the returns functions above.
 
 Similarly, you can calculate the periodic returns for any period (Quarterly, Yearly…) by applying appropriate modifications to the methods above.
+
+**how do we chart returns**
 
 ## Data
 _head output of a sample quanmod ticker_
