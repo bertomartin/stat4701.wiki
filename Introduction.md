@@ -1,5 +1,16 @@
 We will build a back testing framework for investigating trading strategies. In particular, we will implement a strategy based on news sentiment analysis.
 
+## Technical Indicators
+Technical indicators can be broken up into four categories:
+* Trend
+  - e.g Moving Averages (simple and exponential)
+* Volatility
+  - e.g Bollinger Bands
+* Momentum
+  - e.g CCI, RSI
+* Volume
+  - Chaiken Money Flow, Volume
+
 ### notes
 using the quantmod package, the data you get back is wrapped in an xts object. xts is good for time series analysis because it provides a number of utilities for querying the data, such as limiting, filtering, selecting and joining by time period. With the quantmod package you can use the chartSeries command, passing in an xts object, and this will plot a graph that looks like something you'd see on Bloomberg...It has price and volume data over time. This is great for getting an overview of price action, however, what we want to do is to investigate this data, and as we've seen in class, ggplot2 is an excellent package for doing so.
 
