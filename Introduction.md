@@ -29,7 +29,15 @@ To get monthly returns from daily data, you can do: as.xts(to.monthly(gspc)), th
 
 Similarly, you can calculate the periodic returns for any period (Quarterly, Yearly…) by applying appropriate modifications to the methods above.
 
-**how do we chart returns**
+**how do we chart returns?**
+1. chart.Histogram(returnVector, methods=c(“add.centered”, “add.rug”, “add.risk”)) 
+This gives the returns distributed in a Histogram,compared to the normal distribution and with the VaR provided.
+
+2. charts.PerformanceSummary(returnVector) 
+Very useful plot showing cumulative return, daily (or periodic) return and drawdown. Takes as input artihmetic returns under default settings. Change to log returns by setting geometric=F in the function call.
+
+3. chartSeries(priceVector) 
+Use this more for charting price movements than returns. This is a versatile and powerful function and can be used for all sorts of technical analysis. You can add a various technical indicators using the ‘TA=…’ parameter entry
 
 ## Data
 _head output of a sample quanmod ticker_
