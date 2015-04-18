@@ -30,6 +30,7 @@ To get monthly returns from daily data, you can do: as.xts(to.monthly(gspc)), th
 Similarly, you can calculate the periodic returns for any period (Quarterly, Yearly…) by applying appropriate modifications to the methods above.
 
 **how do we chart returns?**
+
 1. chart.Histogram(returnVector, methods=c(“add.centered”, “add.rug”, “add.risk”)) 
 This gives the returns distributed in a Histogram,compared to the normal distribution and with the VaR provided.
 
