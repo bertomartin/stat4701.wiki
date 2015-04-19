@@ -19,6 +19,9 @@ We will build a back testing framework for investigating trading strategies. In 
 * open to close: buy at open, sell at close: dailyReturn(Cl(gspc)) <--arithmetic return
 * close to close: buy at close, sell at close : Delt(Cl(gspc)), gspc is an xts object <--- arithmetic
 
+note: cumulative return is the entire amount of money an investment gained over the entire period of time.
+annualized return is the amount of money the investment has earned in 1 year.
+
 Since we will need to calculate **Cumulative Returns**, we have to figure out how to do this.
 Log returns:  diff(log(Cl(gspc)))
 If you have log returns, you can simply add the values for t, t+1 and t+2 together and then take the exponent to get the 3 day cumulative return.
