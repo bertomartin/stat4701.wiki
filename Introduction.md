@@ -20,6 +20,11 @@ When we backtest, what we are essentially saying is that under the conditions we
 3. drawdowns
 4. sharpe ratio
 
+### Parameter Optimization
+After seeing the results of your strategy, you may be interested in seeing how this strategy would work in different scenarios. For example, instead of choose the 200dma, what if you've chosen the 20dma? This is called parameter optimization. 
+
+When optimizing a parameter, you optimization with respect to a variable of interest, such as the Sharpe ratio or Cumulative returns.
+
 
 ## Process
 1. Get the Data
