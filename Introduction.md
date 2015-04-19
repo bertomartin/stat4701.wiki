@@ -6,10 +6,10 @@ What is a trading strategy? To us, a trading strategy consists of 2 main compone
 1. An idea (**WHY**). This is usually due to your experience and philosophy on how the market operates. The most straightforward are ideas based on past price performance. For example, if the stock went up for the past 3 days, it's likely to go up on the 4th day. The idea is what you use to generates the signal.
 
 2. Trading Rules (**HOW**).
-* Do you intend to only play one side of the market or both. For example, going long when you see your signal or implementing a more complex idea where there are multiple signals for when to go long or short.
-* Profit Protection includes taking profit after you've gain a certain percentage to protect gains.
-* Downside Protection includes getting out of a position that has gone against you at a predetermined percentage loss.
-* Position Sizing includes determining how much of your trading capital to risk on each trade.
+  * Do you intend to only play one side of the market or both. For example, going long when you see your signal or implementing a more complex idea where there are multiple signals for when to go long or short.
+  * Profit Protection includes taking profit after you've gain a certain percentage to protect gains.
+  * Downside Protection includes getting out of a position that has gone against you at a predetermined percentage loss.
+  * Position Sizing includes determining how much of your trading capital to risk on each trade.
 
 ### Backtesting
 When we backtest, what we are essentially saying is that under the conditions we used, our strategy was profitable. If those conditions were to continue, or repeat themselves, than we would have a profitable strategy in our hands.
