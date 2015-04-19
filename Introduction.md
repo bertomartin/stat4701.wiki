@@ -1,5 +1,9 @@
 We will build a back testing framework for investigating trading strategies. In particular, we will implement a strategy based on news sentiment analysis.
 
+### backtesting
+When we backtest, what we are essentially saying is that under the conditions we used, our strategy was profitable. If those conditions were to continue, or repeat themselves, than we would have a profitable strategy in our hands.
+
+
 ## Process
 1. Get the Data
   - We do this using **quantmod** as described below
