@@ -40,6 +40,11 @@ Very useful plot showing cumulative return, daily (or periodic) return and drawd
 3. chartSeries(priceVector) 
 Use this more for charting price movements than returns. This is a versatile and powerful function and can be used for all sorts of technical analysis. You can add a various technical indicators using the ‘TA=…’ parameter entry
 
+**buying/selling/holding?**
+1. we can use a buy or stay out strategy (when signal is 1, buy, when 0, stay out)
+2. we can use a buy/sell strategy where we play both sides.
+3. for the index, we'll just use a buy & hold strategy until the end of the testing period.
+
 ## Data
 _head output of a sample quanmod ticker_
 
