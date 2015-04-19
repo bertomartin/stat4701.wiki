@@ -3,6 +3,12 @@ We will build a back testing framework for investigating trading strategies. In 
 ### backtesting
 When we backtest, what we are essentially saying is that under the conditions we used, our strategy was profitable. If those conditions were to continue, or repeat themselves, than we would have a profitable strategy in our hands.
 
+### understanding performance measures
+1. cumulative returns
+2. annualized returns
+3. drawdowns
+4. sharpe ratio
+
 
 ## Process
 1. Get the Data
