@@ -1,5 +1,9 @@
 We will build a back testing framework for investigating trading strategies. In particular, we will implement a strategy based on news sentiment analysis.
 
+### Why?
+
+Why would you want to backtest your strategy?
+
 ### Selecting a strategy
 What is a trading strategy? To us, a trading strategy consists of 2 main components.
 
