@@ -116,4 +116,31 @@ def news_scrape(rurl):
     return links
 ```
 
+Finally, a basic linear regression was performed by using data from 04/01 - 04/20 for training, to test the open price of 04/21. We obtained the following result:
+
+```json
+
+{
+
+    actual: 128,
+    variance score: 0,
+    rmse: 2.5693,
+    features: [
+        "trend",
+        "score",
+        "Close",
+        "Volume"
+    ],
+    predicted: 125,
+    recommendation: 0,
+    coefs: [
+        2.045,
+        -0.0659,
+        0.2468,
+        -1.6672
+    ],
+    target: "Open Price"
+
+}
+```
 
