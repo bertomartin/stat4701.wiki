@@ -16,11 +16,11 @@ In developing this strategy of understanding a stock's performance and recommend
 ### Code
 
 Here are some snippets of code used in collecting, processing and visualizing the datasets used,
-
-    Some python libraries used:
-    import pandas as p
-    import requests as r
-    from StringIO import StringIO
+```python
+Some python libraries used:
+import pandas as p
+import requests as r
+from StringIO import StringIO
 import datetime
 from bs4 import BeautifulSoup
 import re
@@ -30,3 +30,4 @@ import numpy as np
 from flask import request
 from os import path
 import csv
+```
