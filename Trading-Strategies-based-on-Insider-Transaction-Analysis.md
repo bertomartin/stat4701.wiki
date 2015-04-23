@@ -28,3 +28,9 @@ Rather than apply a series of assumptions to each purchase and sale transaction 
 Following are the results of this analysis using a 6 month rolling period and a 12 month rolling period. We have also broken out the results by Officers and Directors to see if either group's transactions seem more or less savvy with respect to predicting future stock price increases. The average scores are plotted together with Apple's indexed stock price over the time period Jan 1, 2013 through Jan 1, 2015.
 
 ![](https://github.com/bertomartin/stat4701/blob/master/Insider6MoAll.png)
+![](https://github.com/bertomartin/stat4701/blob/master/Insider6MoOff.png)
+![](https://github.com/bertomartin/stat4701/blob/master/Insider6MoDirs.png)
+
+![](https://github.com/bertomartin/stat4701/blob/master/Insider1YrAll.png)
+![](https://github.com/bertomartin/stat4701/blob/master/Insider1YrOff.png)
+![](https://github.com/bertomartin/stat4701/blob/master/Insider1YrDir.png)
