@@ -7,8 +7,9 @@ There are many media outlets on the internet, which produce so much information 
 ### Data Collection, Processing and Modeling
 Most of the data collection and processing was done in Python. The submodule in the repository named, [Market Sentimentalism](https://github.com/EHDEV/market_sentimentalism2) is a python application that uses the Flask web framework to process ETL requests and return json outputs to the client.
 
-This was born out of a script that was wrote to pull news data from Yahoo. However, we ran into some difficulties getting the historical data that we wanted. In addition, we weren't sure exactly which api to use, what data source to collect the news from, and how to perform the sentiment calculation. Therefore, this app was created to handle predefined requests for data with some flexibility. 
+This was born out of a script that was wrote to pull news data from Yahoo. However, we ran into some difficulties getting the historical data that we wanted. In addition, we weren't sure exactly which api to use, what data source to collect the news from, and how to perform the sentiment calculation. Therefore, this app was created to handle predefined requests for data with some flexibility in that the user would make an http request with option of passing some parameters. 
 
+###  Tools
+In developing this strategy of understanding a stock's performance and recommending the action to take the next day, we used python with the [Flask](http://flask.pocoo.org/) framework for ETL and the [Jinja](http://jinja.pocoo.org/) template engine to render visualizations. In scraping news sites, we make great use of the [BeautifulSoup](http://www.crummy.com/software/BeautifulSoup/) and the [requests](http://docs.python-requests.org/en/latest/) library.
 
-* tools
 * difficulties
