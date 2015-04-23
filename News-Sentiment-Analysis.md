@@ -5,6 +5,10 @@ One of the strategies we wanted to test was a trading strategy that is purely ba
 There are many media outlets on the internet, which produce so much information that it is not quite easy to collect, process and analyze all the news in time to make the trade and benefit from it. However, we decided to still look into this and see if by collecting sample news and chatter about a selected stock (AAPL for example), we can have a better understanding of where the company is and how the stock is performing. We also presumed that by using the publicly accessible data on internet and calculating and aggregating the sentiments, we would obtain a feature that can be used by an algorithm in training to predict whether to buy, sell or hold a stock.
 
 ### Data Collection, Processing and Modeling
+Most of the data collection and processing was done in Python. The submodule in the repository named, [Market Sentimentalism](https://github.com/EHDEV/market_sentimentalism2) is a python application that uses the Flask web framework to process ETL requests and return json outputs to the client.
+
+This was born out of a script that was wrote to pull news data from Yahoo. However, we ran into some difficulties getting the historical data that we wanted. In addition, we weren't sure exactly which api to use, what data source to collect the news from, and how to perform the sentiment calculation. Therefore, this app was created to handle predefined requests for data with some flexibility. 
+
 
 * tools
 * difficulties
