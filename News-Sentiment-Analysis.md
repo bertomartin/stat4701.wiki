@@ -13,3 +13,20 @@ This was born out of a script that was wrote to pull news data from Yahoo. Howev
 ###  Tools
 In developing this strategy of understanding a stock's performance and recommending the action to take the next day, we used python with the [Flask](http://flask.pocoo.org/) framework for ETL and the [Jinja](http://jinja.pocoo.org/) template engine to render visualizations. In scraping news sites, we make great use of the [BeautifulSoup](http://www.crummy.com/software/BeautifulSoup/) and the [requests](http://docs.python-requests.org/en/latest/) library. Further, most of the sentiment analysis was done using the [AlchemyAPI](http://www.alchemyapi.com/) tool. 
 
+### Code
+
+Here are some snippets of code used in collecting, processing and visualizing the datasets used,
+
+Some python libraries used:
+`import pandas as p
+import requests as r
+from StringIO import StringIO
+import datetime
+from bs4 import BeautifulSoup
+import re
+from alchemyapi import AlchemyAPI
+import json
+import numpy as np
+from flask import request
+from os import path
+import csv`
